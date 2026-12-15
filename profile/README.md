@@ -40,7 +40,7 @@ reference implementation.
 | Signal, Gate, Agent, and Mesh runtime | Implemented in the alpha Python SDK |
 | JSON signal wire envelope and trajectory receipts | Implemented in the alpha Python SDK |
 | Cross-runtime interoperability and conformance suite | Draft |
-| GatePlan and default-deny control plane | Shipped in the Python SDK (`signal_gating.security`) |
+| Default-deny tool authorization, approvals, and audit trail | Implemented in the alpha Python SDK (`signal_gating.security`) |
 
 The implementation is usable for experiments, but the protocol and public API
 may change before 1.0.
@@ -48,7 +48,7 @@ may change before 1.0.
 ## Try it
 
 ```bash
-pip install "signal-gating @ git+https://github.com/signalgatingprotocol/python-sdk"
+pip install "signal-gating @ git+https://github.com/signalgatingprotocol/python-sdk@50ceb01042867fc3a41e02ed29a90ff5c0d02e7c"
 ```
 
 ```python
