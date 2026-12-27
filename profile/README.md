@@ -7,10 +7,10 @@ Signal Gating is a Python library that sits between your agents. Gates decide wh
 ## Run it
 
 ```bash
-uvx --from git+https://github.com/signalgatingprotocol/python-sdk signal-gating demo
+uvx signal-gating demo
 ```
 
-This is the run in the picture, recorded at [`1c8e699`](https://github.com/signalgatingprotocol/python-sdk/tree/1c8e699b723990ae8261bf8fdcee06faaf9606ea). The alerts are made up. You need [uv](https://docs.astral.sh/uv/) and Git. To build your own, [start here](https://signalgatingprotocol.github.io/start/).
+This is the run in the picture, recorded at [`1c8e699`](https://github.com/signalgatingprotocol/python-sdk/tree/1c8e699b723990ae8261bf8fdcee06faaf9606ea). The alerts are made up. You need [uv](https://docs.astral.sh/uv/). To build your own, [start here](https://signalgatingprotocol.github.io/start/).
 
 ## The four parts
 
