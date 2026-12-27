@@ -4,6 +4,7 @@ This repository controls the public organization profile and the default
 community health files inherited by repositories that do not define their own.
 
 - [`profile/README.md`](./profile/README.md) is the organization landing page.
+- [`brand/`](./brand/README.md) holds the logo, colors and brand guidelines.
 - [`CONTRIBUTING.md`](./CONTRIBUTING.md) routes code and protocol contributions.
 - [`SECURITY.md`](./SECURITY.md) defines private vulnerability reporting.
 - [`SUPPORT.md`](./SUPPORT.md) routes questions, bugs, and design proposals.
