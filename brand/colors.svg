@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 96" role="img" aria-label="The six colors, sized by how much to use">
+  <path fill="#0c4635" d="M0 0h440v96h-440z" />
+  <path fill="#08271f" d="M440 0h160v96h-160z" />
+  <path fill="#f3f6ef" d="M600 0h150v96h-150z" />
+  <path fill="#fff" stroke="#d3ddd7" d="M750 .5h90v95h-90z" />
+  <path fill="#10231c" d="M840 0h80v96h-80z" />
+  <path fill="#ff6a52" d="M920 0h40v96h-40z" />
+</svg>

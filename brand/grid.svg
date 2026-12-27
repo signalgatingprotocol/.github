@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="The icon on its 8 by 8 grid">
+  <rect width="160" height="160" rx="30" fill="#08271f" />
+  <path fill="#f3f6ef" d="M30 20h20v120h-20z" />
+  <path fill="#ff6a52" d="M20 40h120v40h-120z" />
+  <path fill="#fff" d="M100 40h20v40h-20z" />
+  <path fill="none" stroke="#f3f6ef" stroke-opacity=".28" stroke-width=".75" d="M20 0v160M0 20h160M40 0v160M0 40h160M60 0v160M0 60h160M80 0v160M0 80h160M100 0v160M0 100h160M120 0v160M0 120h160M140 0v160M0 140h160" />
+</svg>
